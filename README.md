@@ -1,7 +1,10 @@
 👋 Hi, my name is Hanseong Kim.    
 🌐 I am mainly conducting research on QuestionAnswering(QA) methods derived from Natural Language Processing(NLP).  
 💼 And Currently, I am an undergraduate research student at Ski-ML lab.  
-💬 If you have any questions about project or collaboration, please contact me through ssukim1201@gmail.com .   
+💬 If you have any questions about project or collaboration, please contact me through 
+   ssukim1201@gmail.com   
+   gkstjd1201@naver.com   
+   roy.kim@nonghyup.com   
 
 
 ### 💡 Major Interest
